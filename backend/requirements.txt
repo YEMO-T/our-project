@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic[email]
+python-dotenv
+openai
+supabase-py
+python-pptx
+python-docx
+PyJWT
+bcrypt
+qianfan
+PyPDF2
